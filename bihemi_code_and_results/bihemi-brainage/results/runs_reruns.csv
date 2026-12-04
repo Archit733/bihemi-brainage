@@ -1,0 +1,3 @@
+run,model,train_frac,n_train,seed,params,epochs_run,best_epoch,val_mae,test_mae,test_rmse,test_r2,test_bias_corr,mae_internal,mae_external,n_internal,n_external,minutes_this_session,finished_at,data_sha256
+121,baseline,1.0,2904,2026,33160513,60,56,2.3735,2.8327,3.924,0.9054,-0.4297,2.5501,3.0917,362,395,16.5,2026-12-04T05:59:41,b9b72ef33b4a
+131,baseline,1.0,2904,2027,33160513,60,58,2.4712,2.8477,3.972,0.903,-0.4362,2.5845,3.089,362,395,21.4,2026-12-04T06:21:10,b9b72ef33b4a

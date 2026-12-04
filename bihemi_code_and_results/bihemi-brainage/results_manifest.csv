@@ -1,0 +1,30 @@
+run,label,model,train_frac,seed,aux_weight
+21,Baseline,baseline,1.0,2026,0.5
+31,Baseline,baseline,1.0,2027,0.5
+61,Baseline,baseline,1.0,2028,0.5
+71,Baseline,baseline,1.0,2029,0.5
+81,Baseline,baseline,1.0,2030,0.5
+23,Bi-Hemi,bihemi,1.0,2026,0.5
+33,Bi-Hemi,bihemi,1.0,2027,0.5
+63,Bi-Hemi,bihemi,1.0,2028,0.5
+73,Bi-Hemi,bihemi,1.0,2029,0.5
+83,Bi-Hemi,bihemi,1.0,2030,0.5
+51,Bi-Hemi + cross-attention,bihemi_xattn,1.0,2026,0.5
+52,Bi-Hemi + cross-attention,bihemi_xattn,1.0,2027,0.5
+65,Bi-Hemi + cross-attention,bihemi_xattn,1.0,2028,0.5
+75,Bi-Hemi + cross-attention,bihemi_xattn,1.0,2029,0.5
+85,Bi-Hemi + cross-attention,bihemi_xattn,1.0,2030,0.5
+41,Bi-Hemi without hemisphere loss,bihemi,1.0,2026,0.0
+42,Bi-Hemi without hemisphere loss,bihemi,1.0,2027,0.0
+22,Baseline,baseline,0.25,2026,0.5
+32,Baseline,baseline,0.25,2027,0.5
+24,Bi-Hemi,bihemi,0.25,2026,0.5
+34,Bi-Hemi,bihemi,0.25,2027,0.5
+92,"Baseline, ResNet-10 (fairness check)",baseline_small,1.0,2026,0.5
+91,"Bi-Hemi + cross-attention, ResNet-10",bihemi_xattn_small,1.0,2026,0.5
+93,"Bi-Hemi + cross-attention, ResNet-10",bihemi_xattn_small,1.0,2027,0.5
+94,"Bi-Hemi + cross-attention, ResNet-10",bihemi_xattn_small,1.0,2028,0.5
+95,"Bi-Hemi + cross-attention, ResNet-10",bihemi_xattn_small,1.0,2029,0.5
+96,"Bi-Hemi + cross-attention, ResNet-10",bihemi_xattn_small,1.0,2030,0.5
+121,Baseline (re-run for the lost checkpoint),baseline,1.0,2026,0.5
+131,Baseline (re-run for the lost checkpoint),baseline,1.0,2027,0.5

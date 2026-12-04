@@ -57,6 +57,7 @@ def parse_args(argv=None):
     p.add_argument("--cache", default="/content/cache", help="fast local copy of the data")
     p.add_argument("--epochs", type=int, default=60)
     p.add_argument("--patience", type=int, default=10)
+    p.add_argument("--precise_bn", type=int, default=0)
     p.add_argument("--batch", type=int, default=32)
     p.add_argument("--lr", type=float, default=1e-4)
     p.add_argument("--lr_step", type=int, default=10)
@@ -155,6 +156,27 @@ def predict(model, X, ages, idx, dev, use_amp, bs=64):
             outs["right"].append(r.float().cpu())
     res = {k: (torch.cat(v).numpy() if v else None) for k, v in outs.items()}
     return res
+
+
+@torch.no_grad()
+def recalib_bn(model, X, idx, dev, use_amp, bs, n_batches, seed):
+    bns = [m for m in model.modules() if isinstance(m, torch.nn.modules.batchnorm._BatchNorm)]
+    moms = [m.momentum for m in bns]
+    for m in bns:
+        m.reset_running_stats()
+        m.momentum = None
+    model.train()
+    rng = np.random.default_rng(seed + 7)
+    for k, b in enumerate(batches(idx, bs, rng=rng, train=True)):
+        if k >= n_batches:
+            break
+        bi = torch.as_tensor(np.array(b), device=X.device)
+        x = X[bi].to(dev, non_blocking=True).float().unsqueeze(1)
+        with torch.autocast(device_type=dev.type, dtype=torch.float16, enabled=use_amp):
+            model(x)
+    for m, mo in zip(bns, moms):
+        m.momentum = mo
+    model.eval()
 
 
 def metrics(y, p):
@@ -264,6 +286,8 @@ def main(argv=None):
             cnt += len(b)
         lr_used = opt.param_groups[0]["lr"]
         sched.step()
+        if a.precise_bn:
+            recalib_bn(model, X, tr_idx, dev, use_amp, a.batch, a.precise_bn, a.seed * 1000 + epoch)
         va = predict(model, X, ages, va_idx, dev, use_amp)
         val_mae = metrics(splits.age.to_numpy()[va_idx], va["age"])["mae"]
         improved = val_mae < best_mae - 1e-6

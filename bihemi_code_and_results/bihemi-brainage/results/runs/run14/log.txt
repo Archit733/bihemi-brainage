@@ -1,0 +1,32 @@
+20:14:42 run 14: model=bihemi train_frac=0.25 device=cuda (Tesla T4) amp=True
+20:14:52 scans: train 725, val 323, test 757; mean train age 25.16
+20:14:52 parameters: 33,423,170
+20:14:59 epoch   1/60 | train loss  11.860 | val MAE 11.997 *best* | best 11.997 (ep 1) | lr 1.00e-04 | 3s (23 batches)
+20:15:04 epoch   2/60 | train loss   8.974 | val MAE 11.661 *best* | best 11.661 (ep 2) | lr 1.00e-04 | 4s (23 batches)
+20:15:08 epoch   3/60 | train loss   7.043 | val MAE 14.583 | best 11.661 (ep 2) | lr 1.00e-04 | 3s (23 batches)
+20:15:14 epoch   4/60 | train loss   5.824 | val MAE  4.248 *best* | best 4.248 (ep 4) | lr 1.00e-04 | 4s (23 batches)
+20:15:23 epoch   5/60 | train loss   5.626 | val MAE  6.178 | best 4.248 (ep 4) | lr 1.00e-04 | 3s (23 batches)
+20:15:28 epoch   6/60 | train loss   5.317 | val MAE  9.126 | best 4.248 (ep 4) | lr 1.00e-04 | 3s (23 batches)
+20:15:33 epoch   7/60 | train loss   4.699 | val MAE 15.302 | best 4.248 (ep 4) | lr 1.00e-04 | 3s (23 batches)
+20:15:38 epoch   8/60 | train loss   4.246 | val MAE  3.605 *best* | best 3.605 (ep 8) | lr 1.00e-04 | 4s (23 batches)
+20:15:44 epoch   9/60 | train loss   4.718 | val MAE 10.163 | best 3.605 (ep 8) | lr 1.00e-04 | 3s (23 batches)
+20:15:50 epoch  10/60 | train loss   4.845 | val MAE  4.238 | best 3.605 (ep 8) | lr 1.00e-04 | 3s (23 batches)
+20:16:00 epoch  11/60 | train loss   4.706 | val MAE 15.088 | best 3.605 (ep 8) | lr 9.00e-05 | 3s (23 batches)
+20:16:06 epoch  12/60 | train loss   4.297 | val MAE  4.796 | best 3.605 (ep 8) | lr 9.00e-05 | 3s (23 batches)
+20:16:16 epoch  13/60 | train loss   3.835 | val MAE  4.616 | best 3.605 (ep 8) | lr 9.00e-05 | 3s (23 batches)
+20:16:27 epoch  14/60 | train loss   3.926 | val MAE 20.418 | best 3.605 (ep 8) | lr 9.00e-05 | 3s (23 batches)
+20:16:32 epoch  15/60 | train loss   4.684 | val MAE  3.261 *best* | best 3.261 (ep 15) | lr 9.00e-05 | 4s (23 batches)
+20:16:49 epoch  16/60 | train loss   3.761 | val MAE 10.344 | best 3.261 (ep 15) | lr 9.00e-05 | 3s (23 batches)
+20:16:54 epoch  17/60 | train loss   3.493 | val MAE  3.671 | best 3.261 (ep 15) | lr 9.00e-05 | 3s (23 batches)
+20:16:59 epoch  18/60 | train loss   3.900 | val MAE  7.054 | best 3.261 (ep 15) | lr 9.00e-05 | 3s (23 batches)
+20:17:05 epoch  19/60 | train loss   3.520 | val MAE  4.133 | best 3.261 (ep 15) | lr 9.00e-05 | 3s (23 batches)
+20:17:21 epoch  20/60 | train loss   4.403 | val MAE  6.343 | best 3.261 (ep 15) | lr 9.00e-05 | 3s (23 batches)
+20:17:28 epoch  21/60 | train loss   3.792 | val MAE  3.818 | best 3.261 (ep 15) | lr 8.10e-05 | 3s (23 batches)
+20:17:46 epoch  22/60 | train loss   3.502 | val MAE  6.659 | best 3.261 (ep 15) | lr 8.10e-05 | 3s (23 batches)
+20:17:52 epoch  23/60 | train loss   3.377 | val MAE  3.504 | best 3.261 (ep 15) | lr 8.10e-05 | 3s (23 batches)
+20:17:57 epoch  24/60 | train loss   3.239 | val MAE  4.489 | best 3.261 (ep 15) | lr 8.10e-05 | 3s (23 batches)
+20:18:02 epoch  25/60 | train loss   3.509 | val MAE  4.467 | best 3.261 (ep 15) | lr 8.10e-05 | 3s (23 batches)
+20:18:02 early stopping: no improvement for 10 epochs
+20:18:03 evaluating best model (epoch 15, val MAE 3.261) on the test set ...
+20:18:04 RESULT {"run": 14, "model": "bihemi", "train_frac": 0.25, "n_train": 725, "seed": 2027, "params": 33423170, "epochs_run": 25, "best_epoch": 15, "val_mae": 3.261, "test_mae": 3.5014, "test_rmse": 5.1805, "test_r2": 0.8351, "test_bias_corr": -0.4185, "mae_internal": 3.3234, "mae_external": 3.6645, "n_internal": 362, "n_external": 395, "minutes_this_session": 3.4, "finished_at": "2026-12-02T20:18:04", "data_sha256": "b9b72ef33b4a", "mean_left_minus_right": -0.8365}
+20:18:04 saved preds/run14.csv and a row in runs.csv

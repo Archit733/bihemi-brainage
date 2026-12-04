@@ -1,0 +1,21 @@
+20:10:55 run 13: model=bihemi train_frac=1.0 device=cuda (Tesla T4) amp=True
+20:11:05 scans: train 2904, val 323, test 757; mean train age 25.21
+20:11:05 parameters: 33,423,170
+20:11:19 epoch   1/60 | train loss   9.096 | val MAE 12.422 *best* | best 12.422 (ep 1) | lr 1.00e-04 | 12s (91 batches)
+20:11:33 epoch   2/60 | train loss   6.307 | val MAE 10.194 *best* | best 10.194 (ep 2) | lr 1.00e-04 | 13s (91 batches)
+20:11:47 epoch   3/60 | train loss   5.606 | val MAE  4.561 *best* | best 4.561 (ep 3) | lr 1.00e-04 | 13s (91 batches)
+20:12:07 epoch   4/60 | train loss   5.272 | val MAE  3.195 *best* | best 3.195 (ep 4) | lr 1.00e-04 | 12s (91 batches)
+20:12:19 epoch   5/60 | train loss   5.130 | val MAE 15.029 | best 3.195 (ep 4) | lr 1.00e-04 | 12s (91 batches)
+20:12:38 epoch   6/60 | train loss   5.041 | val MAE  5.465 | best 3.195 (ep 4) | lr 1.00e-04 | 12s (91 batches)
+20:12:51 epoch   7/60 | train loss   4.624 | val MAE  3.247 | best 3.195 (ep 4) | lr 1.00e-04 | 12s (91 batches)
+20:13:05 epoch   8/60 | train loss   4.547 | val MAE  3.341 | best 3.195 (ep 4) | lr 1.00e-04 | 12s (91 batches)
+20:13:19 epoch   9/60 | train loss   4.470 | val MAE  4.162 | best 3.195 (ep 4) | lr 1.00e-04 | 12s (91 batches)
+20:13:37 epoch  10/60 | train loss   4.257 | val MAE  3.478 | best 3.195 (ep 4) | lr 1.00e-04 | 12s (91 batches)
+20:13:54 epoch  11/60 | train loss   4.045 | val MAE  3.369 | best 3.195 (ep 4) | lr 9.00e-05 | 12s (91 batches)
+20:14:07 epoch  12/60 | train loss   3.877 | val MAE  3.844 | best 3.195 (ep 4) | lr 9.00e-05 | 12s (91 batches)
+20:14:21 epoch  13/60 | train loss   3.956 | val MAE  5.522 | best 3.195 (ep 4) | lr 9.00e-05 | 12s (91 batches)
+20:14:40 epoch  14/60 | train loss   3.678 | val MAE  3.775 | best 3.195 (ep 4) | lr 9.00e-05 | 12s (91 batches)
+20:14:40 early stopping: no improvement for 10 epochs
+20:14:41 evaluating best model (epoch 4, val MAE 3.195) on the test set ...
+20:14:42 RESULT {"run": 13, "model": "bihemi", "train_frac": 1.0, "n_train": 2904, "seed": 2027, "params": 33423170, "epochs_run": 14, "best_epoch": 4, "val_mae": 3.195, "test_mae": 3.3222, "test_rmse": 4.8302, "test_r2": 0.8566, "test_bias_corr": -0.54, "mae_internal": 3.0591, "mae_external": 3.5633, "n_internal": 362, "n_external": 395, "minutes_this_session": 3.8, "finished_at": "2026-12-02T20:14:42", "data_sha256": "b9b72ef33b4a", "mean_left_minus_right": -0.182}
+20:14:42 saved preds/run13.csv and a row in runs.csv
